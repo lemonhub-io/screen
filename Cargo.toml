@@ -1,0 +1,17 @@
+[package]
+name = "screen-crop"
+version = "0.1.0"
+edition = "2021"
+description = "Detect a screen recording and the top bar to cut off"
+license = "MIT"
+
+[lib]
+name = "screen_crop"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
